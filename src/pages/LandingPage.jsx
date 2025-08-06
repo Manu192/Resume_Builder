@@ -36,7 +36,7 @@ function Home() {
               <div className="card-body">
                 <h5 className="card-title">Get Started</h5>
                 <p className="card-text">Filter out and find your Job.</p>
-                <Link to="/dashboard" className="btn btn-primary">Let's Go!</Link>
+                <Link to="/resumegenerator" className="btn btn-primary">Let's Go!</Link>
               </div>
             </div>
           </div>
